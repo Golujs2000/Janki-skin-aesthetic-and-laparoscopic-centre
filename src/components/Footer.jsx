@@ -315,6 +315,19 @@ export default function Footer() {
           </p>
         </div>
 
+        {/* Credit Bar */}
+        <div className="pt-4 border-t border-slate-800/80 text-center text-xs text-slate-500">
+          Designed by{' '}
+          <a
+            href="https://nirviai.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-teal-400 hover:text-teal-300 font-semibold transition"
+          >
+            nirviai.com
+          </a>
+        </div>
+
       </div>
     </footer>
   );
